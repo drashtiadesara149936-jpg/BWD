@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>Age Check</title></head>
+<body>
+<h2>Admission Age Check</h2>
+<input type="number" id="age" placeholder="Enter your age">
+<button onclick="checkAge()">Check</button>
+<p id="message"></p>
+<script>
+function checkAge() {
+  var age = Number(document.getElementById('age').value);
+  if (age >= 18) document.getElementById('message').innerHTML = 'Eligible for admission.';
+  else document.getElementById('message').innerHTML = 'Not eligible yet.';
+}
+</script>
+</body>
+</html>

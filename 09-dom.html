@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>DOM Practice</title></head>
+<body>
+<h2 id="title">Hello</h2>
+<p id="message">This is a paragraph.</p>
+<button onclick="changeText()">Change Text</button>
+<script>
+function changeText() {
+  document.getElementById('title').style.color = 'blue';
+  document.getElementById('message').innerHTML = 'Text changed using JavaScript!';
+}
+</script>
+</body>
+</html>
